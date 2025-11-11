@@ -1,2 +1,2 @@
 ###
-simple go logger library
+simple logger library for go
